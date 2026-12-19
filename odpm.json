@@ -1,0 +1,18 @@
+{
+    "python_version": "3.14",
+    "distro_version": "13",
+    "distro_name": "debian",
+    "postgres_version": "18",
+    "odoo_version": "20.0",
+    "dependencies": [],
+    "requirements_txt": [
+        ""
+    ],
+    "odoo_build_date": "latest",
+    "odoo_git_link": "https://github.com/odoo/odoo.git",
+    "platform_name": "odoo",
+    "odpm_version": "4.0",
+    "database": {
+        "language": "en_US"
+    }
+}
