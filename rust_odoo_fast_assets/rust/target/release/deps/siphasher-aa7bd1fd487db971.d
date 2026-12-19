@@ -1,0 +1,11 @@
+/home/yartsev/odoo_projects/github.com/aayartsev/rust_odoo_fast/rust_odoo_fast_assets/rust/target/release/deps/siphasher-aa7bd1fd487db971.d: /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/lib.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/common.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/sip.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/sip128.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/../README.md
+
+/home/yartsev/odoo_projects/github.com/aayartsev/rust_odoo_fast/rust_odoo_fast_assets/rust/target/release/deps/libsiphasher-aa7bd1fd487db971.rlib: /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/lib.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/common.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/sip.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/sip128.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/../README.md
+
+/home/yartsev/odoo_projects/github.com/aayartsev/rust_odoo_fast/rust_odoo_fast_assets/rust/target/release/deps/libsiphasher-aa7bd1fd487db971.rmeta: /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/lib.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/common.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/sip.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/sip128.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/../README.md
+
+/home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/lib.rs:
+/home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/common.rs:
+/home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/sip.rs:
+/home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/sip128.rs:
+/home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/siphasher-1.0.5/src/../README.md:

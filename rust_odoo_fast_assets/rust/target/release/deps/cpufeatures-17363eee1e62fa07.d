@@ -1,0 +1,12 @@
+/home/yartsev/odoo_projects/github.com/aayartsev/rust_odoo_fast/rust_odoo_fast_assets/rust/target/release/deps/cpufeatures-17363eee1e62fa07.d: /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/lib.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/x86.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/../README.md /home/yartsev/odoo_projects/github.com/aayartsev/rust_odoo_fast/rust_odoo_fast_assets/rust/target/release/build/cpufeatures-fac776905a49f252/out/feature_cfg.rs
+
+/home/yartsev/odoo_projects/github.com/aayartsev/rust_odoo_fast/rust_odoo_fast_assets/rust/target/release/deps/libcpufeatures-17363eee1e62fa07.rlib: /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/lib.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/x86.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/../README.md /home/yartsev/odoo_projects/github.com/aayartsev/rust_odoo_fast/rust_odoo_fast_assets/rust/target/release/build/cpufeatures-fac776905a49f252/out/feature_cfg.rs
+
+/home/yartsev/odoo_projects/github.com/aayartsev/rust_odoo_fast/rust_odoo_fast_assets/rust/target/release/deps/libcpufeatures-17363eee1e62fa07.rmeta: /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/lib.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/x86.rs /home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/../README.md /home/yartsev/odoo_projects/github.com/aayartsev/rust_odoo_fast/rust_odoo_fast_assets/rust/target/release/build/cpufeatures-fac776905a49f252/out/feature_cfg.rs
+
+/home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/lib.rs:
+/home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/x86.rs:
+/home/yartsev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.2/src/../README.md:
+/home/yartsev/odoo_projects/github.com/aayartsev/rust_odoo_fast/rust_odoo_fast_assets/rust/target/release/build/cpufeatures-fac776905a49f252/out/feature_cfg.rs:
+
+# env-dep:OUT_DIR=/home/yartsev/odoo_projects/github.com/aayartsev/rust_odoo_fast/rust_odoo_fast_assets/rust/target/release/build/cpufeatures-fac776905a49f252/out
